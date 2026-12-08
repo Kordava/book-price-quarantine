@@ -1,0 +1,12 @@
+{
+  "quarantined": 1,
+  "filtered": [
+    {
+      "id": "atlas",
+      "discount_percent": "90.00",
+      "reason": "discount >= 60%",
+      "reviewed": true
+    }
+  ],
+  "csv": "id,discount_percent,reason,reviewed\natlas,90.00,discount >= 60%,True\n"
+}
